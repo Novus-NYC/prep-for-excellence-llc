@@ -164,6 +164,7 @@ export const routes = {
 
 export const primaryNav: NavItem[] = [
   { href: routes.programs, label: "Programs" },
+  { href: `${routes.programs}#individual-support`, label: "1:1 Services" },
   { href: routes.performingArts, label: "Performing Arts" },
   { href: routes.successStories, label: "Success Stories" },
   { href: routes.about, label: "About" },
