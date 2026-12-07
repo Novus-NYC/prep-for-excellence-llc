@@ -88,8 +88,8 @@ export const site: SiteConfig = {
       "A New York City public school graduate who earned over $80,000 in scholarships and graduated debt-free.",
     bio: [
       "Shawnia Yon is the founder of Prep For Excellence. She is a New York City public school graduate and a Connecticut College alumna, and she graduated debt-free after earning over $80,000 in scholarships.",
-      "She has worked in college admissions, career development and mentorship. Today she partners with schools and organizations to close the college readiness gap for students.",
-      "Alongside her business, Shawnia is a professional dancer and serves on Connecticut College’s Board of Trustees.",
+      "Drawing on her experience in college admissions, career development, and mentorship, Shawnia helps students find and apply for scholarships, understand what to expect in college, and prepare for internships and jobs. She teaches often-overlooked strategies, like tailoring a résumé for a scholarship committee. She also serves on Connecticut College’s Board of Trustees.",
+      "Shawnia is a professional dancer and teaching artist whose credits include a Spotify performance with Clipse, an ESPN US Open commercial featuring Billy Idol, and Ciara’s NYC Takeover music video. She brings that experience into her classes, helping students build technique, confidence, and stage presence.",
     ],
     credentials: [
       "NYC public school graduate",

@@ -95,6 +95,14 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
+            <p className="mt-6 max-w-2xl border-l-4 border-green pl-4 text-base font-semibold text-purple">
+              Pitch Competition Winner · Rockaway Development &amp; Revitalization Corporation (RDRC), Southeast Queens Business Incubator
+            </p>
+            <div className="mt-10 max-w-2xl border-t border-line pt-7">
+              <h3 className="font-display text-display-md font-medium text-purple">Selected Publications</h3>
+              <p className="mt-4 text-lg">Shawnia Yon is a contributing writer on three 2026 briefs from Black EdFluencers-United’s Equity Data Unification Think Tank. The briefs explore how public education data can help families, educators, and policymakers identify gaps in educational opportunity.</p>
+              <a href="https://www.thebe-u.org/projects-6" target="_blank" rel="noreferrer" className="text-cta mt-5 text-base text-purple">Read the briefs <span aria-hidden="true" className="arrow">→</span></a>
+            </div>
           </div>
         </div>
       </section>
