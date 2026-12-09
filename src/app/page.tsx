@@ -270,7 +270,7 @@ export default function HomePage() {
                 />
               ))}
             </div>
-            <div className="mt-6 flex justify-center border-t border-line pt-6">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-8 border-t border-line pt-6 sm:gap-16">
               <div className="relative h-56 w-56 sm:h-64 sm:w-64">
                 <Image
                   src={tobinLogoSrc}
@@ -281,6 +281,14 @@ export default function HomePage() {
                   className="object-contain"
                 />
               </div>
+              <Image
+                src="/images/dancewave.png"
+                alt="Dancewave, Transforming lives through dance"
+                width={424}
+                height={471}
+                sizes="(min-width: 640px) 230px, 200px"
+                className="h-auto w-[200px] sm:w-[230px]"
+              />
             </div>
           </div>
           <VendorDetails className="reveal mt-10 max-w-3xl" />
